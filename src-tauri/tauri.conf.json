@@ -1,8 +1,8 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
   "productName": "mini-Gemini",
-  "version": "0.1.0",
-  "identifier": "com.tauri.dev",
+  "version": "1.0.0",
+  "identifier": "com.mini.gemini",
   "build": {
     "frontendDist": "../src",
     "devUrl": "https://gemini.google.com",
@@ -13,10 +13,13 @@
     "windows": [
       {
         "title": "mini-Gemini",
-        "width": 800,
-        "height": 600,
+        "width": 1200,
+        "height": 800,
         "resizable": true,
-        "fullscreen": false
+        "fullscreen": false,
+        "decorations": true,
+        "transparent": false,
+        "url": "https://gemini.google.com"
       }
     ],
     "security": {

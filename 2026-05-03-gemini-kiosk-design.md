@@ -54,3 +54,11 @@ A lightweight desktop app that loads only `gemini.google.com` in a minimal kiosk
 - Gemini loads and is fully functional
 - No UI lag during extended use
 - Builds successfully for both macOS and Windows
+
+## Status
+✅ COMPLETE (2026-05-03)
+- Task 1: Scaffold Tauri v2 project
+- Task 2: Configure kiosk window for Gemini
+- Task 3: macOS build
+- Task 4: Add GitHub Actions build workflow
+- Task 5: Verify and test (final)
